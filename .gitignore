@@ -1,0 +1,33 @@
+# ===== Java compiled files =====
+*.class
+
+# ===== Tomcat generated files =====
+*.log
+*.tmp
+*.bak
+*.swp
+
+# ===== Build folders =====
+build/
+target/
+out/
+
+# ===== Eclipse / IntelliJ / NetBeans =====
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+nbproject/
+
+# ===== Tomcat specific =====
+work/
+temp/
+logs/
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+
+# ===== Optional (recommended for your case) =====
+WEB-INF/classes/
